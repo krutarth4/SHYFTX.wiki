@@ -31,7 +31,7 @@ Acceptance Criteria:
     User Story: As a farmer/broker, I want to submit a transport request and have the system match my order with other nearby orders, so that I can reduce transportation costs.
     Acceptance Criteria: I wrote in detail but we can choose main ones
 
-Submission of Detailed Transport Requests
+4. Submission of Detailed Transport Requests
 
     Form Fields: Ensure the transport request form includes fields for:
 
